@@ -1,0 +1,11 @@
+git commit -m "first commit" -------git branch -M main
+g
+it remote add origin https://github.com/Bhavani-3399/diwalisale2.git
+
+echo "# diwalisale2" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Bhavani-3399/diwalisale2.git
+git push -u origin main
